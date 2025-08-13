@@ -1,0 +1,17 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "net9.0": true,
+        "FinanceManagementSystem\\bin\\Debug/*.0": false,
+        "FinanceManagementSystem\\bin\\Debug/*.*": false,
+        "**/obj": true,
+        "**/bin": true,
+        "**/.vscode": true
+    },
+    "explorerExclude.backup": {},
+    "files.autoSave": "afterDelay"
+}
